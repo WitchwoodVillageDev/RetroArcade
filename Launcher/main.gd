@@ -1,7 +1,6 @@
 extends Node2D
 ## Retro Arcade launcher: pick any of the twenty games and it starts in its own window.
-## Mouse, keyboard or controller. Games are found relative to this folder:
-## the Retro Arcade games beside it, Rustwake beside the RetroArcade folder.
+## Mouse, keyboard or controller. Games are found beside this folder.
 
 const W := 640
 const H := 360
@@ -12,7 +11,7 @@ const PANEL_X := 424.0
 
 ## [folder, display name, genre, blurb]
 const GAMES := [
-	["../Rustwake", "RUSTWAKE", "Side-scrolling shooter", "Fight through three levels of drones and gunships, upgrade your ship, and bring down the War Engine."],
+	["Rustwake", "RUSTWAKE", "Side-scrolling shooter", "Fight through three levels of drones and gunships, upgrade your ship, and bring down the War Engine."],
 	["Hopscale", "HOPSCALE", "Platformer", "Run, jump and stomp across four stages to reach the flag."],
 	["Cryptdelver", "CRYPTDELVER", "Dungeon crawler", "Clear rooms, find the stairs and slay the demon lord on floor 3."],
 	["Gemfall", "GEMFALL", "Match-three puzzle", "Swap gems into lines and reach each goal before your moves run out."],

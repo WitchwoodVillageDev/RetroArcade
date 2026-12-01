@@ -48,7 +48,7 @@ application/export_d3d12=0
 
 def targets():
     out = [('Launcher', os.path.join(ROOT, 'Launcher'), 'Retro Arcade'),
-           ('Rustwake', os.path.join(os.path.dirname(ROOT), 'Rustwake'), 'Rustwake')]
+           ('Rustwake', os.path.join(ROOT, 'Rustwake'), 'Rustwake')]
     out += [(g, os.path.join(ROOT, g), g) for g in GAMES]
     return out
 

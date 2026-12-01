@@ -1,6 +1,6 @@
 # Retro Arcade
 
-Nineteen small retro games made with Godot 4.6, each its own project in this folder. All art is from PixelLab: sprites from Pixen, seamless tiles from Tiles Pro, and the shared pixel font from its font tool. Sound and music are chiptune, synthesised in code.
+Nineteen small retro games made with Godot 4.6, each its own project in this folder, plus `Rustwake/`, the side-scrolling shooter that came first, and a launcher for all twenty. All art is from PixelLab: sprites from Pixen, seamless tiles from Tiles Pro, and the shared pixel font from its font tool. Sound and music are chiptune, synthesised in code.
 
 Open any game folder in Godot 4.6 (or run `godot --path <Game>`) and press Play. Every game can be played with mouse and keyboard or with a controller.
 
@@ -8,13 +8,13 @@ Open any game folder in Godot 4.6 (or run `godot --path <Game>`) and press Play.
 
 `Launcher/` is a menu of all nineteen games plus Rustwake. Open it in Godot and press Play (or run `godot --path Launcher`), then pick a game with the mouse, arrows or stick and click, Space or A to start it. Each game opens in its own window; the launcher stays open behind it. Esc or B quits.
 
-It finds the games by relative path: the Retro Arcade games beside it, and Rustwake at `D:/Godot Projects/Rustwake` (beside the `RetroArcade` folder). It starts them with the same Godot it is running in. Thumbnails are in `Launcher/assets/thumbs/` (`<Game>.png` for the preview, `<Game>_small.png` for the grid); the list of games, genres and blurbs is `GAMES` in `Launcher/main.gd`.
+It finds the games by relative path, in the folders beside it (Rustwake included). It starts them with the same Godot it is running in. Thumbnails are in `Launcher/assets/thumbs/` (`<Game>.png` for the preview, `<Game>_small.png` for the grid); the list of games, genres and blurbs is `GAMES` in `Launcher/main.gd`.
 
 ## Windows executables
 
-`Export/` holds everything built for Windows: `Retro Arcade.exe` (the launcher) and one `<Game>.exe` per game, Rustwake included. Each is a single file with its data embedded, about 105 MB, almost all of it the Godot engine. Keep them in one folder: the exported launcher starts the game `.exe` files beside it. Any game `.exe` also runs on its own.
+The executables aren't in the repository (about 2 GB); build them with the command below. `Export/` holds everything built for Windows: `Retro Arcade.exe` (the launcher) and one `<Game>.exe` per game, Rustwake included. Each is a single file with its data embedded, about 105 MB, almost all of it the Godot engine. Keep them in one folder: the exported launcher starts the game `.exe` files beside it. Any game `.exe` also runs on its own.
 
-To rebuild: `python _kit/export_all.py` (all of them) or `python _kit/export_all.py Hopscale Launcher` (some). It adds a "Windows Desktop" preset (`export_presets.cfg`) to any project without one, Rustwake included (Rustwake's `.gitignore` already ignores that file), and needs the Godot 4.6.1 export templates installed.
+To rebuild: `python _kit/export_all.py` (all of them) or `python _kit/export_all.py Hopscale Launcher` (some). It adds a "Windows Desktop" preset (`export_presets.cfg`, ignored by git) to any project without one, and needs the Godot 4.6.1 export templates installed.
 
 Each `.exe` has its own icon, cut from its launcher thumbnail (the launcher's is a 2x2 of four games). `python _kit/make_icons.py` rebuilds them into `_kit/icons/<Game>.ico`; the crop for each game is `CROPS` in that script. The export presets point at those files by absolute path, so after moving the `RetroArcade` folder, run `export_all.py` again (it rewrites the path).
 
