@@ -1,0 +1,11 @@
+# Godot cache and per-machine export settings (export_all.py writes the presets)
+.godot/
+export_presets.cfg
+*.translation
+/android/
+
+# built executables (python _kit/export_all.py rebuilds them; too big for git)
+/Export/
+
+__pycache__/
+*.pyc
