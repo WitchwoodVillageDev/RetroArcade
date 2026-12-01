@@ -12,7 +12,7 @@ It finds the games by relative path, in the folders beside it (Rustwake included
 
 ## Windows executables
 
-The executables aren't in the repository (about 2 GB); build them with the command below. `Export/` holds everything built for Windows: `Retro Arcade.exe` (the launcher) and one `<Game>.exe` per game, Rustwake included. Each is a single file with its data embedded, about 105 MB, almost all of it the Godot engine. Keep them in one folder: the exported launcher starts the game `.exe` files beside it. Any game `.exe` also runs on its own.
+The executables aren't in the repository (about 2 GB): download them from the [Releases page](https://github.com/WitchwoodVillageDev/RetroArcade/releases), or build them with the command below. `Export/` holds everything built for Windows: `Retro Arcade.exe` (the launcher) and one `<Game>.exe` per game, Rustwake included. Each is a single file with its data embedded, about 105 MB, almost all of it the Godot engine. Keep them in one folder: the exported launcher starts the game `.exe` files beside it. Any game `.exe` also runs on its own.
 
 To rebuild: `python _kit/export_all.py` (all of them) or `python _kit/export_all.py Hopscale Launcher` (some). It adds a "Windows Desktop" preset (`export_presets.cfg`, ignored by git) to any project without one, and needs the Godot 4.6.1 export templates installed.
 
